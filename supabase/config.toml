@@ -1,0 +1,4 @@
+[functions.chat]
+# Authentication is explicitly verified via getUser in the handler, including
+# projects using the new publishable keys / asymmetric JWT signing keys.
+verify_jwt = false
